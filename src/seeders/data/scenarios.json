@@ -1,0 +1,23 @@
+[
+  {
+    "scenario_number": 1,
+    "simulation_link": "https://connector.eagle3dstreaming.com/v5/kathyu.168/Tridonic_Case1_v9/tridonicconfig",
+    "title": "Scenario 1",
+    "summary": "This is the summary for scenario 1.",
+    "thumbnail": "/images/scenario-thumbnail-1.png"
+  },
+  {
+    "scenario_number": 2,
+    "simulation_link": "https://connector.eagle3dstreaming.com/v5/kathyu.168/Tridonic_Case2_v7/tridonicconfig",
+    "title": "Scenario 2",
+    "summary": "This is the summary for scenario 2.",
+    "thumbnail": "/images/scenario-thumbnail-2.png"
+  },
+  {
+    "scenario_number": 3,
+    "simulation_link": "https://connector.eagle3dstreaming.com/v5/kathyu.168/Tridonic_Case3_v11/tridonicconfig",
+    "title": "Scenario 3",
+    "summary": "This is the summary for scenario 3.",
+    "thumbnail": "/images/scenario-thumbnail-3.png"
+  }
+]
